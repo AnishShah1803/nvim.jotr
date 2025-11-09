@@ -1,0 +1,16 @@
+# Neovim plugin gitignore
+
+# macOS
+.DS_Store
+
+# Vim swap files
+*.swp
+*.swo
+*~
+
+# Neovim data
+.nvim/
+
+# Logs
+*.log
+
